@@ -1,0 +1,20 @@
+PRIORITYDESK REPORT - 26-11-2026
+==================================================
+
+TOP 5 PRIORITIES
+  1. Lab Exercise 8 [Assignment] - OVERDUE by 2d (score 8.0)
+  2. Calculus Assignment 3 [Assignment] - in 2d (score 5.6)
+  3. Milestone 2 Report [Assignment] - in 4d (score 5.2)
+  4. Tech Fest Hackathon [Event] - in 2d (score 5.2)
+  5. Calculus [Assignment] - in 5d (score 5.0)
+
+OVERDUE ASSIGNMENTS
+  ! Lab Exercise 8 (Python) was due 24-11-2026
+
+EVENT CONFLICTS
+  ! Tech Fest Hackathon vs Calculus Assignment 3: only 2h free, 6h needed
+
+EVENTS YOU CAN SAFELY SKIP (relevance 1-2)
+  - Cultural Night on 29-11-2026
+  - Movie Night on 30-11-2026
+  - Football Match on 03-12-2026

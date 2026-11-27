@@ -48,8 +48,8 @@ Variables, conditionals, loops (`break`, `continue`, `pass`), lists, tuples, dic
 ## Team
 | Name | Enrollment | Contribution |
 |------|-----------|--------------|
-| Aryan Sharma (Leader) | S26CSEU0440 | Menu, integration, report generator, data analysis |
-| Samarth Raghav Singh | S26CSEU0448 | Assignment Manager, CSV storage |
-| Sarthak Lakhmani | S26CSEU0443 | Event Manager, CSV storage |
-| Gagan Singh | S26CSEU0430 | Priority Ranking Engine |
-| Bhoumik Shivhare | S26CSEU0436 | Conflict Detector, validation, testing |
+| Aryan Sharma (Leader) | S26CSEU0440 | Integration, File Handling, GUI |
+| Samarth Raghav Singh | S26CSEU0448 | Priority Ranking Engine, Assignment Manager |
+| Sarthak Lakhmani | S26CSEU0443 | Data Analysis |
+| Gagan Singh | S26CSEU0430 | Conflict Detector |
+| Bhoumik Shivhare | S26CSEU0436 | Report Generator, Event Manager |
